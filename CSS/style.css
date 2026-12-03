@@ -1133,3 +1133,299 @@ body {
         font-size: 13px;
     }
 }
+
+
+@media (max-width: 993px) {
+    .hero {
+        min-height: auto;
+        padding: 60px 6%;
+        gap: 30px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(42px, 6vw, 60px);
+    }
+
+    .hero-image {
+        height: 400px;
+    }
+
+    .hero-circle {
+        width: 330px;
+        height: 330px;
+    }
+
+    .hero-caption {
+        padding: 12px 16px;
+    }
+
+    .hero-bottom {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 55px 7%;
+        gap: 35px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-content > p {
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-bottom {
+        justify-content: center;
+        margin-top: 35px;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 480px;
+        height: 380px;
+    }
+
+    .hero-image img {
+        width: 85%;
+        height: 90%;
+    }
+
+    .hero-circle {
+        width: 320px;
+        height: 320px;
+    }
+
+    .hero-sticker {
+        right: 0;
+    }
+
+    .hero-caption {
+        left: 0;
+        bottom: 0;
+    }
+}
+
+@media (max-width: 450px) {
+    .hero {
+        padding: 45px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 43px;
+    }
+
+    .hero-content > p {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        gap: 15px;
+    }
+
+    .hero-btn {
+        padding: 13px 18px;
+        font-size: 13px;
+    }
+
+    .hero-bottom {
+        gap: 12px;
+    }
+
+    .hero-bottom h3 {
+        font-size: 20px;
+    }
+
+    .hero-bottom p {
+        font-size: 10px;
+    }
+
+    .hero-image {
+        height: 300px;
+    }
+
+    .hero-circle {
+        width: 250px;
+        height: 250px;
+    }
+
+    .hero-sticker {
+        top: 15px;
+        right: -5px;
+        padding: 10px 13px;
+        font-size: 10px;
+    }
+
+    .hero-caption {
+        padding: 10px 13px;
+    }
+
+    .hero-caption h3 {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 993px) {
+    .iklan {
+        padding: 45px 6% 30px;
+    }
+
+    .iklan-top {
+        gap: 35px;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .iklan-heading h2 {
+        font-size: 55px;
+    }
+
+    .iklan-description {
+        padding: 25px;
+    }
+
+    .iklan-description h3 {
+        font-size: 21px;
+    }
+
+    .iklan-bottom {
+        margin-top: 50px;
+        gap: 15px;
+    }
+
+    .iklan-feature {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 768px) {
+    .iklan-top {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .iklan-heading {
+        text-align: center;
+    }
+
+    .iklan-heading h2 {
+        font-size: clamp(45px, 8vw, 65px);
+    }
+
+    .iklan-bottom {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-top: 40px;
+    }
+
+    .iklan-feature {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 450px) {
+    .iklan {
+        padding: 40px 22px 30px;
+    }
+
+    .iklan-heading h2 {
+        font-size: 42px;
+    }
+
+    .iklan-description {
+        padding: 22px;
+        box-shadow: 5px 5px 0 var(--main-color);
+    }
+
+    .iklan-description h3 {
+        font-size: 20px;
+    }
+
+    .iklan-description p {
+        font-size: 13px;
+    }
+
+    .iklan-sticker {
+        margin-top: 22px;
+    }
+
+    .iklan-bottom {
+        padding-top: 25px;
+    }
+}
+
+@media (max-width: 617px) {
+    .checkout-modal {
+        padding: 15px;
+    }
+
+    .checkout-content {
+        max-width: 100%;
+        padding: 25px 20px;
+        border-radius: 14px;
+    }
+
+    .checkout-content h2 {
+        font-size: 21px;
+        padding-right: 20px;
+    }
+
+    #checkoutItems {
+        gap: 12px;
+        margin: 18px 0;
+    }
+
+    .checkout-item {
+        gap: 10px;
+    }
+
+    .checkout-item h4 {
+        font-size: 13px;
+    }
+
+    .checkout-item p {
+        font-size: 12px;
+    }
+
+    #checkoutTotal {
+        font-size: 18px;
+    }
+
+    #confirmOrder {
+        padding: 13px;
+    }
+}
+
+@media (max-width: 356px) {
+    .checkout-content {
+        padding: 22px 15px;
+    }
+
+    .checkout-content h2 {
+        font-size: 19px;
+    }
+
+    .checkout-item {
+        align-items: flex-start;
+    }
+
+    .checkout-item h4 {
+        font-size: 12px;
+    }
+
+    .checkout-item span {
+        font-size: 11px;
+    }
+
+    .checkout-item p {
+        font-size: 11px;
+    }
+}
