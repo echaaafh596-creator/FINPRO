@@ -1,0 +1,192 @@
+<div class="menu-card" data-category="nasi-paket">
+                    <div class="menu-image">
+                        <img src="assets/download (22).jpe" alt="Project 1">
+                    </div>
+
+                    <div class="menu-info">
+                        <span class="menu-category">20.000</span>
+                        <h3>Paket ayam kremes</h3>
+                        <p>
+                            Paket nasi + ayam goreng kremes. Gratis es teh.
+                        </p>
+                        <button href="#" class="menu-button">
+                            Add to cart
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="nasi-paket">
+                    <div class="menu-image">
+                        <img src="assets/download (23).jpe" alt="Project 1">
+                    </div>
+
+                    <div class="menu-info">
+                        <span class="menu-category">18.000</span>
+                        <h3>Paket Lele goreng</h3>
+                        <p>
+                            Paket nasi + lele goreng. Gratis es teh.
+                        </p>
+                        <button href="#" class="menu-button">
+                            add to cart
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="lauk-sayur">
+                    <div class="menu-image">
+                        <img src="assets/image.png" alt="Project 1">
+                    </div>
+
+                    <div class="menu-info">
+                        <span class="menu-category">15.000</span>
+                        <h3>Cah kangkung</h3>
+                        <p>
+                            Tumisan kangkung segar.
+                        </p>
+                        <button href="#" class="menu-button">
+                            add to cart
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="minuman">
+                    <div class="menu-image">
+                        <img src="assets/Es jeruk.jpe" alt="Project 1">
+                    </div>
+
+                    <div class="menu-info">
+                        <span class="menu-category">8.000</span>
+                        <h3>Es jeruk</h3>
+                        <p>
+                            Jeruk peras segar.
+                        </p>
+                        <button href="#" class="menu-button">
+                            add to cart
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="lauk-sayur">
+                    <div class="menu-image">
+                        <img src="assets/download (25).jpe" alt="Project 1">
+                    </div>
+
+                    <div class="menu-info">
+                        <span class="menu-category">45.000</span>
+                        <h3>Gurame Bakar</h3>
+                        <p>
+                            Gurame bakar berat 5 ons untuk 3 orang.
+                        </p>
+                        <button href="#" class="menu-button">
+                            add to cart
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="minuman">
+                    <div class="menu-image">
+                        <img src="assets/es teh krampul.jpe" alt="Project 1">
+                    </div>
+
+                    <div class="menu-info">
+                        <span class="menu-category">5.000</span>
+                        <h3>Teh Kampul</h3>
+                        <p>
+                            Teh dengan perasan jeruk nipis.
+                        </p>
+                    </div>
+                    <button href="#" class="menu-button">
+                        add to cart
+                    </button>
+                </div>
+                <div class="menu-card" data-category="nasi-paket">
+                    <div class="menu-image">
+                        <img src="assets/nasi goreng.jpe" alt="Project 1">
+                    </div>
+
+                    <div class="menu-info">
+                        <span class="menu-category">19.000</span>
+                        <h3>Nasi goreng kampung</h3>
+                        <p>
+                            Nasi goreng dengan irisan ayam kampung.
+                        </p>
+                    </div>
+                    <button href="#" class="menu-button">
+                        add to cart
+                    </button>
+                </div>
+                <div class="menu-card" data-category="lauk-sayur">
+                    <div class="menu-image">
+                        <img src="assets/telor balado.jpe" alt="Project 1">
+                    </div>
+
+                    <div class="menu-info">
+                        <span class="menu-category">5.000</span>
+                        <h3>Telur balado</h3>
+                        <p>
+                            Telur rebus dengan bumbu balado.
+                        </p>
+                    </div>
+                    <button href="#" class="menu-button">
+                        add to cart
+                    </button>
+                </div>
+                <div class="menu-card" data-category="lauk-sayur">
+                    <div class="menu-image">
+                        <img src="assets/Nasi putih yang sempurna_.jpe" alt="Project 1">
+                    </div>
+
+                    <div class="menu-info">
+                        <span class="menu-category">3.000</span>
+                        <h3>Nasi putih</h3>
+                        <p>
+                            Nasi putih pulen.
+                        </p>
+                    </div>
+                    <button href="#" class="menu-button">
+                        add to cart
+                    </button>
+                </div>
+                <div class="menu-card" data-category="lauk-sayur">
+                    <div class="menu-image">
+                        <img src="assets/download (27).jpe" alt="Project 1">
+                    </div>
+
+                    <div class="menu-info">
+                        <span class="menu-category">3.000</span>
+                        <h3>Orek tempe</h3>
+                        <p>
+                            Tempe goreng renyah dengan bumbu kecap.
+                        </p>
+                    </div>
+                    <button href="#" class="menu-button">
+                        add to cart
+                    </button>
+                </div>
+                <div class="menu-card" data-category="lauk-sayur">
+                    <div class="menu-image">
+                        <img src="assets/Ayam Geprek.jpe" alt="Project 1">
+                    </div>
+
+                    <div class="menu-info">
+                        <span class="menu-category">15.000</span>
+                        <h3>Ayam geprek</h3>
+                        <p>
+                            Ayam goreng penyet dengan sambal pedas.
+                        </p>
+                    </div>
+                    <button href="#" class="menu-button">
+                        add to cart
+                    </button>
+                </div>
+                <div class="menu-card" data-category="nasi-paket">
+                    <div class="menu-image">
+                        <img src="assets/download (28).jpe" alt="Project 1">
+                    </div>
+
+                    <div class="menu-info">
+                        <span class="menu-category">10.000</span>
+                        <h3>Paket nasi uduk</h3>
+                        <p>
+                            Nasi uduk dengan berbagai lauk sedap.
+                        </p>
+                    </div>
+                    <button href="#" class="menu-button">
+                        add to cart
+                    </button>
+                </div>

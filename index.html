@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WARASA</title>
+    <!-- link remixicon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+        integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- link favicon -->
+    <link rel="shortcut icon" href="assets/restaurant-2-fill.svg" type="image/x-icon">
+    <!-- link css -->
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/menu.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-bawah">
+            <div class="header-top">
+                <i class="ri-restaurant-2-fill"></i>
+                <a href="#" class="logo">WARASA</a>
+
+            </div>
+
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Cari produk...">
+                <button id="searchBtn">Search</button>
+            </div>
+
+
+            <div class="header-cart" id="cartIcon">
+                <i class="ri-shopping-cart-2-fill"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+
+            <span class="hero-label">
+                <i class="ri-restaurant-2-fill"></i>
+                WARUNG RASA NUSANTARA
+            </span>
+
+            <h1>
+                Rasa rumahan,<br>
+                <span>selalu bikin</span><br>
+                ingin pulang.
+            </h1>
+
+            <p>
+                Dari nasi hangat sampai lauk favorit,
+                nikmati kelezatan masakan Nusantara
+                dengan harga yang bersahabat.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#menu" class="hero-btn">
+                    Explore Menu
+                    <i class="ri-arrow-right-line"></i>
+                </a>
+
+                <span class="hero-note">
+                    Freshly made, full of love!
+                </span>
+            </div>
+
+            <div class="hero-bottom">
+                <div>
+                    <h3>12+</h3>
+                    <p>Menu Pilihan</p>
+                </div>
+
+                <div class="hero-line"></div>
+
+                <div>
+                    <h3>100%</h3>
+                    <p>Rasa Nusantara</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <div class="hero-circle"></div>
+
+            <img src="assets/download (21).jpe" alt="Hidangan WARASA">
+
+            <div class="hero-sticker">
+                <i class="ri-heart-3-fill"></i>
+                Made with love
+            </div>
+
+            <div class="hero-caption">
+                <span>01 / OUR SPECIAL</span>
+                <h3>Comfort food,<br>every day.</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="keranjang">
+        <div class="cart-overlay" id="cartOverlay"></div>
+
+        <div class="cart-drawer" id="cartDrawer">
+
+            <div class="cart-header">
+                <h2>Makanmu hari ini</h2>
+                <i class="ri-close-line" id="closeCart"></i>
+            </div>
+
+            <div class="cart-content" id="cartItems">
+                <p>Kamu belum memilih!</p>
+            </div>
+
+            <div class="cart-footer">
+                <h3 id="cartTotal">Total: Rp 0</h3>
+                <button id="checkoutBtn">Pesan</button>
+            </div>
+        </div>
+    </section>
+
+    <div class="checkout-modal" id="checkoutModal">
+        <div class="checkout-content">
+            <button id="closeCheckout">×</button>
+
+            <h2>Ringkasan Pesanan</h2>
+
+            <div id="checkoutItems"></div>
+
+            <h3 id="checkoutTotal">Total: Rp0</h3>
+
+            <button id="confirmOrder">Konfirmasi Pesanan</button>
+        </div>
+    </div>
+
+    <section class="promosi">
+        <div class="banner-container">
+
+            <div class="banner-utama">
+                <img src="assets/WARASA (3).png" alt="Banner Utama">
+            </div>
+
+            <div class="banner-kanan">
+
+                <div class="banner-item">
+                    <img src="assets/WARASA (1).png" alt="">
+                </div>
+
+                <div class="banner-item">
+                    <img src="assets/WARASA (2).png" alt="">
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="iklan">
+        <div class="iklan-top">
+            <div class="iklan-heading">
+                <span class="iklan-label">KENALAN DULU SAMA WARASA!</span>
+
+                <h2>
+                    MAKAN ENAK,<br>
+                    <span>GA HARUS</span><br>
+                    MAHAL!
+                </h2>
+
+                <div class="iklan-sticker">GOOD FOOD, GOOD MOOD!</div>
+            </div>
+
+            <div class="iklan-description">
+                <span class="iklan-number">02 — ABOUT US</span>
+
+                <h3>Lebih dari sekadar mengisi perut.</h3>
+
+                <p>
+                    Ini bukan cuma soal makan, tapi juga soal menikmati
+                    hidangan yang enak dengan harga bersahabat.
+                    Di WARASA, kami ingin semua orang bisa menikmati
+                    masakan rumahan yang lezat tanpa harus mengeluarkan
+                    banyak uang.
+                </p>
+
+                <p>
+                    Mulai dari nasi paket, ayam, ikan, lauk-pauk,
+                    sayuran, hingga minuman segar. Semuanya hadir
+                    untuk menemani waktu makanmu.
+                </p>
+
+                <a href="#menu" class="iklan-btn">
+                    Lihat Menu Kami
+                    <i class="ri-arrow-right-line"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="iklan-bottom">
+            <div class="iklan-feature">
+                <i class="ri-home-heart-fill"></i>
+                <span>Rasa Rumahan</span>
+            </div>
+
+            <div class="iklan-feature">
+                <i class="ri-price-tag-3-fill"></i>
+                <span>Harga Bersahabat</span>
+            </div>
+
+            <div class="iklan-feature">
+                <i class="ri-emotion-happy-fill"></i>
+                <span>Bikin Kenyang & Senang</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu" id="menu">
+        <div class="title">
+            <h2>Menu Hari Ini</h2>
+            <p>Pilih makanmu hari ini!</p>
+        </div>
+
+        <div class="menu-layout">
+            <div class="filter-container">
+                <button class="filter-btn active">SEMUA</button>
+                <button class="filter-btn">Nasi Paket</button>
+                <button class="filter-btn">Lauk & Sayur</button>
+                <button class="filter-btn">Minuman</button>
+            </div>
+
+            <div class="menu-content">
+                <div class="menu-container" id="menuContainer">
+
+                </div>
+
+                <a href="menu.html" class="all-btn">Lihat Semua</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+
+        <img src="assets/download (29).jpe" class="footer-image" alt="">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <h2>WARASA.</h2>
+                <p>Bringing the authentic taste of Nusantara to your table.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="index.html">Home</a>
+                <a href="#">About us</a>
+                <a href="menu.html">Our Menu</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <a href="#">Instagram</a>
+                <a href="#">WhatsApp</a>
+                <a href="#">Email</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 WARASA. All rights reserved.</p>
+            <p>Made with love.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="JS/main.js"></script>
+    <script src="JS/menu.js"></script>
+    <script src="JS/cart.js"></script>
+    <script>
+        tampilkanMenu(8);
+    </script>
+</body>
+
+</html>
